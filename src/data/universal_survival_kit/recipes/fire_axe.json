@@ -1,0 +1,24 @@
+{
+    "type": "crafting_shaped",
+    "key": {
+        "a":{
+            "item": "universal_survival_kit:universal_material"
+        },
+        "b":{
+            "item": "stick"
+        },
+        "c":{
+            "item": "copper_ingot"
+        }
+    },
+    "pattern": [
+        "ca ",
+        "ab ",
+        " b "
+    ],
+    "result": {
+        "item": "universal_survival_kit:fire_axe"
+    },
+    "category": "equipment"
+
+}

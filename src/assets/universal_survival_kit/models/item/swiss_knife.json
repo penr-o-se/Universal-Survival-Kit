@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "universal_survival_kit:item/swiss_knife"
+  }
+}

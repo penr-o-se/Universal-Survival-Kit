@@ -1,0 +1,27 @@
+{
+    "icon": "universal_survival_kit:universal_material",
+    "translation_key": "itemGroup.universal_survival_kit.universal_survival_kit",
+    "items":[
+        "universal_survival_kit:universal_material",
+        "universal_survival_kit:bat",
+        "universal_survival_kit:baton",
+        "universal_survival_kit:butcher_knife",
+        "universal_survival_kit:butterfly_knife",
+        "universal_survival_kit:cue",
+        "universal_survival_kit:fire_axe",
+        "universal_survival_kit:golf",
+        "universal_survival_kit:hammer",
+        "universal_survival_kit:military_knife",
+        "universal_survival_kit:swiss_knife",
+        "universal_survival_kit:canned_bacon",
+        "universal_survival_kit:canned_beans",
+        "universal_survival_kit:canned_beef",
+        "universal_survival_kit:canned_chicken",
+        "universal_survival_kit:canned_ham",
+        "universal_survival_kit:canned_sardine",
+        "universal_survival_kit:canned_tomato",
+        "universal_survival_kit:canned_tuna",
+        "universal_survival_kit:energy_bar",
+        "universal_survival_kit:mre"
+    ]
+}

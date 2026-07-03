@@ -1,0 +1,18 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "paper"
+        },
+        {
+            "item": "sugar"
+        },
+        {
+            "item": "wheat"
+        }
+    ],
+    "result": {
+        "item": "universal_survival_kit:energy_bar"
+    },
+    "category": "misc"
+}

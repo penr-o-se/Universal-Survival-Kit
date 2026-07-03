@@ -1,0 +1,15 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "universal_survival_kit:canned_beans"
+        },
+        {
+            "item": "cod"
+        }
+    ],
+    "result": {
+        "item": "universal_survival_kit:canned_tuna"
+    },
+    "category": "misc"
+}

@@ -1,0 +1,18 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "universal_survival_kit:energy_bar"
+        },
+        {
+            "item": "golden_apple"
+        },
+        {
+            "item": "golden_carrot"
+        }
+    ],
+    "result": {
+        "item": "universal_survival_kit:mre"
+    },
+    "category": "misc"
+}

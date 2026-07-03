@@ -1,0 +1,17 @@
+{
+"type":"sword",
+"max_stack_size":1,
+"max_damage":1000,
+"tier":"minecraft:diamond",
+"damage":9.5,
+"speed":-2.0,
+"attribute_modifiers": [
+    { 
+    "slot":"mainhand", 
+    "attribute": "forge:step_height_addition", 
+    "name": "forge:step_height_addition", 
+    "amount": 0.5, 
+    "operation": "addition" 
+    }
+  ]
+}

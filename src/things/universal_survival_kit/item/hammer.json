@@ -1,0 +1,17 @@
+{
+"type":"axe",
+"max_stack_size":1,
+"max_damage":800,
+"tier":"minecraft:iron",
+"damage":9.5,
+"speed":-3.2,
+"attribute_modifiers": [
+    { 
+    "slot":"mainhand", 
+    "attribute": "minecraft:generic.knockback_resistance", 
+    "name": "minecraft:generic.knockback_resistance", 
+    "amount": 0.05, 
+    "operation": "addition" 
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+    "type":"plain",
+    "food":{
+        "nutrition":3,
+        "saturation":0.8,
+        "meat":false,
+        "fast":true,
+        "always_eat":true,
+        "effects":[
+            {
+                "effect":"minecraft:speed",
+                "duration":3000,
+                "amplifier":0,
+                "visible":true,
+                "show_particles":true,
+                "show_icon":true
+            }
+        ]
+    },
+    "lore":[
+        {"translate":"tooltip.universal_survival_kit.energy_bar.tip1","italic":false,"color":"gray"},
+        {"translate":"tooltip.universal_survival_kit.energy_bar.tip2","italic":false,"color":"blue"}
+    ]
+}

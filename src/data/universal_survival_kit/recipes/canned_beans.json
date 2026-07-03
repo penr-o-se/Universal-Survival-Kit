@@ -1,0 +1,24 @@
+{
+    "type": "crafting_shaped",
+    "key": {
+        "a":{
+            "item": "iron_nugget"
+        },
+        "b":{
+            "tag": "villager_plantable_seeds"
+        },
+        "c":{
+            "item": "paper"
+        }
+    },
+    "pattern": [
+        " a ",
+        "cbc",
+        " a "
+    ],
+    "result": {
+        "item": "universal_survival_kit:canned_beans",
+        "count": 3
+    },
+    "category": "misc"
+}

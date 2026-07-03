@@ -1,0 +1,24 @@
+{
+    "type": "crafting_shaped",
+    "key": {
+        "a":{
+            "item": "iron_nugget"
+        },
+        "b":{
+            "item": "apple"
+        },
+        "c":{
+            "item": "paper"
+        }
+    },
+    "pattern": [
+        " a ",
+        "cbc",
+        " a "
+    ],
+    "result": {
+        "item": "universal_survival_kit:canned_tomato",
+        "count": 2
+    },
+    "category": "misc"
+}

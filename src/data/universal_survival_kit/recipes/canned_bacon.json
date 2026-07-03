@@ -1,0 +1,15 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "universal_survival_kit:canned_beans"
+        },
+        {
+            "item": "porkchop"
+        }
+    ],
+    "result": {
+        "item": "universal_survival_kit:canned_bacon"
+    },
+    "category": "misc"
+}

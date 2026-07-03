@@ -1,0 +1,8 @@
+{
+"type":"axe",
+"max_stack_size":1,
+"max_damage":1500,
+"tier":"minecraft:iron",
+"damage":7.5,
+"speed":-2.8
+}

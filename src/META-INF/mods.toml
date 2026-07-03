@@ -1,0 +1,17 @@
+modLoader="lowcodefml"
+loaderVersion="[47,)"
+license="MIT License"
+ 
+[[mods]]
+    modId="universal_survival_kit"
+    version="1.0.0"
+    displayName="Universal Survival Kit"
+    authors="PenR0se"
+    description="Some universal things that may be useful."
+
+[[dependencies.universal_survival_kit]]
+    modId="jsonthings"
+    mandatory=true
+    versionRange="[0.9.9,)"
+    ordering="NONE"
+    side="BOTH"

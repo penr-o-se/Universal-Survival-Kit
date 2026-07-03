@@ -1,0 +1,37 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        {
+            "tag": "logs"
+        },
+        {
+            "item": "copper_ingot"
+        },
+        {
+            "item": "copper_ingot"
+        },
+        {
+            "item": "copper_ingot"
+        },
+        {
+            "item": "copper_ingot"
+        },
+        {
+            "item": "iron_nugget"
+        },
+        {
+            "item": "iron_nugget"
+        },
+        {
+            "item": "iron_nugget"
+        },
+        {
+            "item": "iron_nugget"
+        }
+        
+    ],
+    "result": {
+        "item": "universal_survival_kit:universal_material"
+    },
+    "category": "misc"
+}

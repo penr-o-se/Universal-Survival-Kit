@@ -1,0 +1,24 @@
+{
+"type":"axe",
+"max_stack_size":1,
+"max_damage":500,
+"tier":"minecraft:iron",
+"damage":5.5,
+"speed":-2.8,
+"attribute_modifiers": [
+    { 
+    "slot":"mainhand", 
+    "attribute": "forge:entity_reach", 
+    "name": "forge:entity_reach", 
+    "amount": 0.5, 
+    "operation": "addition" 
+    },
+    { 
+    "slot":"mainhand", 
+    "attribute": "minecraft:generic.attack_knockback", 
+    "name": "minecraft:generic.attack_knockback", 
+    "amount": 0.5, 
+    "operation": "addition" 
+    }
+  ]
+}

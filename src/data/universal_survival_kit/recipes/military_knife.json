@@ -1,0 +1,18 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "universal_survival_kit:swiss_knife"
+        },
+        {
+            "item": "netherite_ingot"
+        },
+        {
+            "tag": "trim_templates"
+        }
+    ],
+    "result": {
+        "item": "universal_survival_kit:military_knife"
+    },
+    "category": "equipment"
+}

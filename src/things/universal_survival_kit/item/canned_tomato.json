@@ -1,0 +1,24 @@
+{
+    "type":"plain",
+    "food":{
+        "nutrition":4,
+        "saturation":0.6,
+        "meat":false,
+        "fast":false,
+        "always_eat":true,
+        "effects":[
+            {
+                "effect":"minecraft:instant_health",
+                "duration":1,
+                "amplifier":0,
+                "visible":true,
+                "show_particles":true,
+                "show_icon":true
+            }
+        ]
+    },
+    "lore":[
+        {"translate":"tooltip.universal_survival_kit.canned_tomato.tip1","italic":false,"color":"gray"},
+        {"translate":"tooltip.universal_survival_kit.canned_tomato.tip2","italic":false,"color":"blue"}
+    ]
+}

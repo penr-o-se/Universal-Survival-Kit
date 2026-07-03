@@ -1,0 +1,17 @@
+{
+"type":"sword",
+"max_stack_size":1,
+"max_damage":800,
+"tier":"minecraft:iron",
+"damage":10,
+"speed":-2.6,
+"attribute_modifiers": [
+    { 
+    "slot":"mainhand", 
+    "attribute": "minecraft:generic.armor", 
+    "name": "minecraft:generic.armor", 
+    "amount": 1, 
+    "operation": "addition" 
+    }
+  ]
+}

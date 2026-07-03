@@ -1,0 +1,24 @@
+{
+    "type": "crafting_shaped",
+    "key": {
+        "a":{
+            "item": "universal_survival_kit:universal_material"
+        },
+        "b":{
+            "item": "iron_ingot"
+        },
+        "c":{
+            "item": "stick"
+        }
+    },
+    "pattern": [
+        " b ",
+        " a ",
+        " c "
+    ],
+    "result": {
+        "item": "universal_survival_kit:butcher_knife"
+    },
+    "category": "equipment"
+
+}

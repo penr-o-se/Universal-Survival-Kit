@@ -1,0 +1,10 @@
+{
+    "type":"plain",
+    "food":{
+        "nutrition":5,
+        "saturation":0.9,
+        "meat":true,
+        "fast":false,
+        "always_eat":false
+    }
+}

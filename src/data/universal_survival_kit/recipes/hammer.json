@@ -1,0 +1,20 @@
+{
+    "type": "crafting_shaped",
+    "key": {
+        "a":{
+            "item": "universal_survival_kit:universal_material"
+        },
+        "b":{
+            "item": "stick"
+        }
+    },
+    "pattern": [
+        " a ",
+        " ba",
+        "b  "
+    ],
+    "result": {
+        "item": "universal_survival_kit:hammer"
+    },
+    "category": "equipment"
+}

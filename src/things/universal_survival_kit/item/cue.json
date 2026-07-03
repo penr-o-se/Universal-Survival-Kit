@@ -1,0 +1,17 @@
+{
+"type":"axe",
+"max_stack_size":1,
+"max_damage":400,
+"tier":"minecraft:iron",
+"damage":4,
+"speed":-2.6,
+"attribute_modifiers": [
+    { 
+    "slot":"mainhand", 
+    "attribute": "forge:entity_reach", 
+    "name": "forge:entity_reach", 
+    "amount": 1.0, 
+    "operation": "addition" 
+    }
+  ]
+}

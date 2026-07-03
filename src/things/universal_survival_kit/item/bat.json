@@ -1,0 +1,8 @@
+{
+"type":"sword",
+"max_stack_size":1,
+"max_damage":500,
+"tier":"minecraft:iron",
+"damage":6,
+"speed":-2.4
+}

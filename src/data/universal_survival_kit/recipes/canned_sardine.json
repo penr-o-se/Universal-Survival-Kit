@@ -1,0 +1,16 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "universal_survival_kit:canned_beans"
+        },
+        {
+            "item": "salmon"
+        }
+    ],
+    "result": {
+        "item": "universal_survival_kit:canned_sardine",
+        "count": 1
+    },
+    "category": "misc"
+}

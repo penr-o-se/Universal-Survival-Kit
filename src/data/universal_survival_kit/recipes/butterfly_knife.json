@@ -1,0 +1,20 @@
+{
+    "type": "crafting_shaped",
+    "key": {
+        "a":{
+            "item": "universal_survival_kit:universal_material"
+        },
+        "b":{
+            "item": "iron_ingot"
+        }
+    },
+    "pattern": [
+        "   ",
+        " b ",
+        "a  "
+    ],
+    "result": {
+        "item": "universal_survival_kit:butterfly_knife"
+    },
+    "category": "equipment"
+}

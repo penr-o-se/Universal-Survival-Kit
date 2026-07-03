@@ -1,0 +1,18 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "universal_survival_kit:bat"
+        },
+        {
+            "item": "obsidian"
+        },
+        {
+            "tag": "trim_templates"
+        }
+    ],
+    "result": {
+        "item": "universal_survival_kit:baton"
+    },
+    "category": "equipment"
+}
